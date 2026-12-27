@@ -1,6 +1,6 @@
 # ovoz-models
 
-Copies of the voice files that [Ovoz](https://github.com/tolibjon-tech/ovoz) downloads. The program asks Hugging Face first and comes here when it gets no answer. Nothing in the files was changed.
+Copies of the voice files that [Ovoz](https://github.com/tolibjon-tech/ovoz) downloads. The program asks Hugging Face first and comes here when it gets no answer. Nothing in the files was changed; the one that is too large for GitHub lies here in two parts.
 
 ## gapiring-edge
 
@@ -34,3 +34,18 @@ The model is from [gradium/phonon-31m-en](https://huggingface.co/gradium/phonon-
 | `phonon/voices/miles.safetensors` | 256,136 | `eab20e4f159b48cfbc01b1885804e24f681f80e7a64f909182763a4e3361bee8` |
 | `phonon/voices/bryony.safetensors` | 256,136 | `bcc207a73b7885e45b49ab633d3377a10158292e3a7cef9cd6764ad107f1cb9b` |
 | `phonon/voices/hugh.safetensors` | 256,136 | `3169d74b47a54d1eb15e4c243f56393abe9fe90c7e1c308ecf96ee67618b152a` |
+
+## pokka
+
+Chinese. Pokka by bgub, Apache-2.0, with Mimi by Kyutai, CC BY 4.0. Licence text: [pokka/LICENSE](pokka/LICENSE). The list of readings is phrase-pinyin-data by mozillazg, MIT: [pokka/READINGS-LICENSES.txt](pokka/READINGS-LICENSES.txt). The female voice comes from AISHELL-3 by Yao Shi et al., Beijing Shell Shell Technology Co., Ltd., Apache-2.0.
+
+From [bgub/pokka](https://huggingface.co/bgub/pokka/tree/b446ce463298e0b45565b8885c6ab5d74b5e141e/pokka-mini-web), version `b446ce463298e0b45565b8885c6ab5d74b5e141e`. `model.safetensors.0` and `model.safetensors.1` one after the other are its `model.safetensors`, SHA-256 `b65389f1f7c9a39b5e8f106338a94b5dafd85c57dfc103f948d949a899d7f393`; `voices/female.safetensors` is called `voices/presets/zh.safetensors` there.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `pokka/model.safetensors.0` | 67,108,864 | `77c36e55af6cc3527dd8bac23941997cacb022012d878a97a3f5c9cac0fcc9cd` |
+| `pokka/model.safetensors.1` | 64,868,028 | `a8c9064616a96e522cbd2f83fbe05b4b8a3d613644da2818b93f4f38e510e15b` |
+| `pokka/zh_phrases.json.gz` | 1,803,247 | `b96fcd897a3e9c58260b51afbac017f6c9994fb1e1851205fc45f6a199a97837` |
+| `pokka/tokenizer-v5.json` | 961,201 | `631b948cc618319785a833f1d210b2d4c4278e7a2690cc0d559578e771036b46` |
+| `pokka/config.json` | 1,702 | `b099ff2ad39f5595ed681a8be4f52d6856ae11370274215a71c04dc0dd1fbbc2` |
+| `pokka/voices/female.safetensors` | 8,584 | `ac9671f4f53fc58dc59d0d48b495043d9fea882678dc3a10547a15b78a501b2f` |
