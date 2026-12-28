@@ -1,6 +1,6 @@
-# ovoz-models
+# lison-models
 
-Copies of the voice files that [Ovoz](https://github.com/tolibjon-tech/ovoz) downloads. The program asks Hugging Face first and comes here when it gets no answer. Nothing in the files was changed; the one that is too large for GitHub lies here in two parts.
+Copies of the voice files that [Lison](https://github.com/tolibjon-tech/lison) downloads. The program asks Hugging Face first and comes here when it gets no answer. Nothing in the files was changed; the one that is too large for GitHub lies here in two parts.
 
 ## gapiring-edge
 
